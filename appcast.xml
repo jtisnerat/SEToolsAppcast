@@ -13,6 +13,29 @@
       new version" section of the SETools-Mac README for the full process.
     -->
     <item>
+      <title>Version 4.0.0</title>
+      <sparkle:version>4.0.0</sparkle:version>
+      <sparkle:shortVersionString>4.0.0</sparkle:shortVersionString>
+      <pubDate>Tue, 24 Nov 2026 22:53:38 +0000</pubDate>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <ul>
+          <li><b>Cage Builder</b> — Lay out a cage and price its NRR in one place, step by step in 3D. Start from a cage in the VDC Explorer or from scratch; entrance, camera, trays and CabE are set for you. It replaces the Cage Designer and comes with a short tour.</li>
+          <li><b>One flow per project</b> — A project runs from customer to cage, feasibility request, diagram and mails, one step after the other, with a Next bar in each tool.</li>
+          <li><b>Send</b> — One page for the mails to the AE, to COM and to the customer, in five languages. The customer gets a non-binding budget with clean PDFs, and each mail is logged in Salesforce once it&#x27;s sent.</li>
+          <li><b>CRDs straight from the mail</b> — The CRD mail generates the CRDs through Order Automation.</li>
+          <li><b>EIA Reference reworked</b> — Tabs for addressing, feature support and BGP communities, a clearer matrix with routing columns, and a peering vs. LAN calculator.</li>
+          <li><b>Rate SE Tools, report problems</b> — Rate SE Tools with stars and a comment. Report a Problem replaces Send Feedback and takes the tool, the steps and an optional screenshot.</li>
+          <li><b>More reliable cages and pricing</b> — Hot aisle stays when a cage comes from VDC or starts from scratch, a project is priced only at its own IBX, and undo in the Builder brings the NRR back too.</li>
+        </ul>
+      ]]></description>
+      <enclosure url="https://api.github.com/repos/jtisnerat/SE-Tool-Releases/releases/assets/789178394"
+                 sparkle:version="4.0.0"
+                 sparkle:shortVersionString="4.0.0"
+                 sparkle:edSignature="rAbYKQPx+Q8KFGNmYi0DnOoEE99LosvRxDnXOh9upMau3j0w1Z6XPicEUUsOG/olaoVNK9hU9NmsZazdy/PkCg==" length="19567244"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 3.31.0</title>
       <sparkle:version>3.31.0</sparkle:version>
       <sparkle:shortVersionString>3.31.0</sparkle:shortVersionString>
