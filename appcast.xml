@@ -13,6 +13,24 @@
       new version" section of the SETools-Mac README for the full process.
     -->
     <item>
+      <title>Version 4.1.0</title>
+      <sparkle:version>4.1.0</sparkle:version>
+      <sparkle:shortVersionString>4.1.0</sparkle:shortVersionString>
+      <pubDate>Fri, 27 Nov 2026 23:38:05 +0000</pubDate>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <ul>
+          <li><b>PPP limit warning</b> — The calculator, the wizard and the Cage Builder warn when the Primary circuits could deliver more than 200% of the contracted kVA, as the Power Provisioning Policy allows. Thanks to Basharat Tariq for the feedback.</li>
+          <li><b>Safer project packages</b> — Opening a .seproject from someone else only brings in the vendor quotes inside the package.</li>
+        </ul>
+      ]]></description>
+      <enclosure url="https://api.github.com/repos/jtisnerat/SE-Tool-Releases/releases/assets/802459622"
+                 sparkle:version="4.1.0"
+                 sparkle:shortVersionString="4.1.0"
+                 sparkle:edSignature="2EKJUw79BNMDg2YQ+dy281sm906fY2mEZRK2JFjWJGMRphIaM3qy7Tn4GdszVbpGD66Jxt5vnH/hqmZD/V2GBA==" length="19704303"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 4.0.0</title>
       <sparkle:version>4.0.0</sparkle:version>
       <sparkle:shortVersionString>4.0.0</sparkle:shortVersionString>
