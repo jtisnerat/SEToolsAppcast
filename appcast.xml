@@ -13,6 +13,27 @@
       new version" section of the SETools-Mac README for the full process.
     -->
     <item>
+      <title>Version 4.2.0</title>
+      <sparkle:version>4.2.0</sparkle:version>
+      <sparkle:shortVersionString>4.2.0</sparkle:shortVersionString>
+      <pubDate>Mon, 30 Nov 2026 11:40:04 +0000</pubDate>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <ul>
+          <li><b>SE-Tools is now Atlas</b> — New name, new icon. Your projects, settings and sign-in stay as they are.</li>
+          <li><b>A welcome page</b> — Atlas greets you next to the sidebar when it starts; the first click takes you to your projects.</li>
+          <li><b>One look across the tools</b> — Banners, status lines and result cards look the same in every tool, colours mean the same everywhere, and the four calculators share one result card.</li>
+          <li><b>Fits narrow windows</b> — Tool headers, the Cage NRR, IBX Finder and the VDC controls wrap in a narrow window instead of running past its edge.</li>
+          <li><b>Small fixes</b> — The wizard&#x27;s warnings turn amber again, the EIA toast says “Copied” once, Return and Escape work in sheets, and the command palette keeps the keyboard.</li>
+        </ul>
+      ]]></description>
+      <enclosure url="https://api.github.com/repos/jtisnerat/SE-Tool-Releases/releases/assets/812439206"
+                 sparkle:version="4.2.0"
+                 sparkle:shortVersionString="4.2.0"
+                 sparkle:edSignature="CmDAESFu/EnyY31hPKVIGuhhWLSyzMR1rAIOvtytEn6CphraDLcLe529cQt4QgvpR0+0ENwCBFizmSoaqAjQCQ==" length="18760498"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 4.1.0</title>
       <sparkle:version>4.1.0</sparkle:version>
       <sparkle:shortVersionString>4.1.0</sparkle:shortVersionString>
