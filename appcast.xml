@@ -13,6 +13,28 @@
       new version" section of the SETools-Mac README for the full process.
     -->
     <item>
+      <title>Version 4.2.1</title>
+      <sparkle:version>4.2.1</sparkle:version>
+      <sparkle:shortVersionString>4.2.1</sparkle:shortVersionString>
+      <pubDate>Wed, 02 Dec 2026 09:20:07 +0000</pubDate>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:minimumUpdateVersion>4.2.0</sparkle:minimumUpdateVersion>
+      <description><![CDATA[
+        <ul>
+          <li><b>Price lists stay current</b> — Sign in to SharePoint in Settings ▸ Connections and Atlas keeps your imported price lists up to date by itself. Your photo comes from there too.</li>
+          <li><b>More of the diagram priced</b> — The Diagram Builder prices cross connects, Internet Access on its own port and Fabric Metro Connect from the price lists. Smart Hands is no longer a service there.</li>
+          <li><b>The cage builds itself in 3D</b> — The cage wall grows up from the floor once you pick the cage type, and new trays come down into place. In the guided plan the step card no longer covers the plan.</li>
+          <li><b>A new welcome</b> — The glass A draws itself in the middle of the window, then ATLAS unfolds out of it.</li>
+          <li><b>Atlas in the Dock</b> — An app still named SE-Tools after the update renames itself to Atlas.</li>
+        </ul>
+      ]]></description>
+      <enclosure url="https://api.github.com/repos/jtisnerat/SE-Tool-Releases/releases/assets/821496493"
+                 sparkle:version="4.2.1"
+                 sparkle:shortVersionString="4.2.1"
+                 sparkle:edSignature="A4D2RcQzgVim8FqD/gtWTnOrQdO/qg4rF09jBY/+Nk9TDCgzGFFbgKyXcd1JlZYfBAV0R7N0dY8JNMTy4tSECQ==" length="18999513"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 4.2.0</title>
       <sparkle:version>4.2.0</sparkle:version>
       <sparkle:shortVersionString>4.2.0</sparkle:shortVersionString>
