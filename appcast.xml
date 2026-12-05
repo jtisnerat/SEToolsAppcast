@@ -13,6 +13,31 @@
       new version" section of the SETools-Mac README for the full process.
     -->
     <item>
+      <title>Version 4.2.2</title>
+      <sparkle:version>4.2.2</sparkle:version>
+      <sparkle:shortVersionString>4.2.2</sparkle:shortVersionString>
+      <pubDate>Sat, 05 Dec 2026 19:07:04 +0000</pubDate>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:minimumUpdateVersion>4.2.0</sparkle:minimumUpdateVersion>
+      <description><![CDATA[
+        <ul>
+          <li><b>Cage NRR is now Colo Quote</b> — One tool for a cage or secure cabinets: a Cage | Secure Cabinets switch on the first step, so secure cabinets no longer need a project first. Space &amp; Power is charged monthly per kVA at the rate you type, and the customer mail names both one-time and monthly costs. The Cage Builder plans cages only.</li>
+          <li><b>Cage Builder from scratch</b> — Start with just the IBX, the racks and the kVA, and ten racks are laid out at once; without a project you pick the IBX in the New cage dialog. Eight numbered steps, racks before the cage type, and ventilation plates that look like the real perforated tiles.</li>
+          <li><b>kVA per rack</b> — Split the contracted kVA rack by rack in Colo Quote and the Cage Builder. Each rack gets the smallest circuit that carries it, and the feeds follow.</li>
+          <li><b>More in the customer PDF</b> — Optional extras such as PDU upgrades and vertical cable management after the prices, picked in the Send step and not in the total, and a page on the site: its spot on the map, its certifications and whether it sells Fabric ports. Neither goes into the COM PDF.</li>
+          <li><b>Design update 2027</b> — The Diagram Builder draws in the new Equinix solution-diagram look, Dark or Light, or keeps the Original one. Fabric shows in red, redundant connections as double lines, and a legend names every kind of line. Pick it in the export step; PNG and PDF follow.</li>
+          <li><b>Discard or refresh projects</b> — Work without a project can be discarded beside Save as project. A refresh button (⌘R) rereads projects, templates and bundles from disk.</li>
+          <li><b>A new mail banner</b> — Mails open with a dark banner and the wordmark, the content in a framed card.</li>
+          <li><b>A sign of life</b> — The A at the top of the sidebar draws itself again every few minutes, as on the welcome page. It stays still with Reduce Motion.</li>
+        </ul>
+      ]]></description>
+      <enclosure url="https://api.github.com/repos/jtisnerat/SE-Tool-Releases/releases/assets/837879954"
+                 sparkle:version="4.2.2"
+                 sparkle:shortVersionString="4.2.2"
+                 sparkle:edSignature="57FmYGnvtvPHhW++1YXXcBFVKhfVybLmBiDkoDKPT8fo5RQ1fPxlB11OGmRobhFnL+KAjH/Ko8W9azYdjwkcDw==" length="20214181"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 4.2.1</title>
       <sparkle:version>4.2.1</sparkle:version>
       <sparkle:shortVersionString>4.2.1</sparkle:shortVersionString>
