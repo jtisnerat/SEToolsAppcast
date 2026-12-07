@@ -13,6 +13,29 @@
       new version" section of the SETools-Mac README for the full process.
     -->
     <item>
+      <title>Version 4.2.3</title>
+      <sparkle:version>4.2.3</sparkle:version>
+      <sparkle:shortVersionString>4.2.3</sparkle:shortVersionString>
+      <pubDate>Mon, 07 Dec 2026 21:31:20 +0000</pubDate>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:minimumUpdateVersion>4.2.0</sparkle:minimumUpdateVersion>
+      <description><![CDATA[
+        <ul>
+          <li><b>Updates install themselves</b> — Atlas checks every few hours and downloads updates in the background. &quot;Restart to Update&quot; in the sidebar installs right away; otherwise the update installs when you quit.</li>
+          <li><b>Customer view</b> — Press ⌥⌘H before sharing your screen. Margin, Equinix&#x27;s cost, list prices and ComSol notes leave Colo Quote, the Cage Builder and Send; sell prices, layouts and diagrams stay.</li>
+          <li><b>Cage Builder keeps your work</b> — Changing the rack count keeps each rack&#x27;s cabinet, units and depth. A redrawn layout gets its door and camera back.</li>
+          <li><b>Siri and Margin Calculator</b> — Siri&#x27;s kVA answer follows your working region. Adjust Margin keeps its base while you change the margin.</li>
+          <li><b>Quotes and mails</b> — PDU upgrades and cable management in the customer PDF follow the quote&#x27;s margin. kVA per rack steps from each rack&#x27;s own value, and the customer mail names the price overview clearly.</li>
+          <li><b>Steadier everywhere</b> — Closing the open project returns to your scratch work. The Diagram Builder&#x27;s priced PDF waits for Fabric prices. AEs without a manager show in the AE mapping. Odd input such as &quot;inf&quot; no longer ends the app.</li>
+        </ul>
+      ]]></description>
+      <enclosure url="https://api.github.com/repos/jtisnerat/SE-Tool-Releases/releases/assets/847459471"
+                 sparkle:version="4.2.3"
+                 sparkle:shortVersionString="4.2.3"
+                 sparkle:edSignature="x0FEhBroW/h9xVxHlOj1HZgdmNniJZfw5SsoysJoqyFfef9S7j+hVD2XclAcHLqLpye1Z10PlKg/GpUcbd2tAw==" length="20331701"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 4.2.2</title>
       <sparkle:version>4.2.2</sparkle:version>
       <sparkle:shortVersionString>4.2.2</sparkle:shortVersionString>
