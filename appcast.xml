@@ -13,6 +13,30 @@
       new version" section of the SETools-Mac README for the full process.
     -->
     <item>
+      <title>Version 4.2.4</title>
+      <sparkle:version>4.2.4</sparkle:version>
+      <sparkle:shortVersionString>4.2.4</sparkle:shortVersionString>
+      <pubDate>Thu, 10 Dec 2026 07:48:36 +0000</pubDate>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:minimumUpdateVersion>4.2.0</sparkle:minimumUpdateVersion>
+      <description><![CDATA[
+        <ul>
+          <li><b>Monthly price in the Cage Builder</b> — A new last step asks for the rate per kVA a month, the term and the annual increase. Colo Quote shows the MRC on its summary.</li>
+          <li><b>Patch panels in the cage wall</b> — Patch panels can sit in the cage wall. The Cage Builder puts a demarcation box beside the entrance, and plan, 3D and the layout PDF show it.</li>
+          <li><b>Submit the CDD after a won deal</b> — A won project gets a &quot;Submit the CDD&quot; step and stays with the open ones until it&#x27;s done. Opening ServiceNow puts the order number on the clipboard.</li>
+          <li><b>Smart Build PDF in full</b> — Every scope line is shown in full and continues on extra pages if needed. NRR and MRC are shown apart, and typing a final NRR sets the matching margin.</li>
+          <li><b>kVA per cabinet</b> — The VDC Explorer shows each cabinet&#x27;s kVA, filters and sorts Secure Cabs by it, and adds it to the CSV export.</li>
+          <li><b>Usable IPs for routed blocks</b> — For Static, BGP and VRRP Static the EIA calculator counts the whole block. The Diagram Builder shows the block size.</li>
+          <li><b>Smaller things</b> — Return adds a line in multiline fields. The Docs Hub drops Equinix Metal and gets an API Catalog tile.</li>
+        </ul>
+      ]]></description>
+      <enclosure url="https://api.github.com/repos/jtisnerat/SE-Tool-Releases/releases/assets/859267478"
+                 sparkle:version="4.2.4"
+                 sparkle:shortVersionString="4.2.4"
+                 sparkle:edSignature="mZyaXh/rZVzQyL7LdFVeu94UIziJ0+byP0JAdYGTo0FBfxVazshyc8ttCXwb2Y5edYCMuz77EnkXJdrqbSSOBw==" length="20660382"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 4.2.3</title>
       <sparkle:version>4.2.3</sparkle:version>
       <sparkle:shortVersionString>4.2.3</sparkle:shortVersionString>
