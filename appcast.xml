@@ -13,6 +13,31 @@
       new version" section of the SETools-Mac README for the full process.
     -->
     <item>
+      <title>Version 4.3.0</title>
+      <sparkle:version>4.3.0</sparkle:version>
+      <sparkle:shortVersionString>4.3.0</sparkle:shortVersionString>
+      <pubDate>Fri, 11 Dec 2026 17:20:57 +0000</pubDate>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:minimumUpdateVersion>4.2.0</sparkle:minimumUpdateVersion>
+      <description><![CDATA[
+        <ul>
+          <li><b>Faster project start</b> — New project now takes three steps: the opportunity, a check of what it says, and where the work starts. The VDC request raised for the opportunity is looked up on its own, and the project opens in the right tool.</li>
+          <li><b>Feasibility request in one place</b> — Link the request VDC already has, or raise a new one, in a single sheet. It sits at the end of the Cage Builder and Colo Quote, and the checklist opens it directly.</li>
+          <li><b>Customer Design Document as PDF</b> — Export the CDD as an A4 PDF with the cage, the cabinets, the power and the plan.</li>
+          <li><b>Any power on any rack</b> — In the Cage Builder, a rack can get as many circuits as needed, of any type, on both sides or one. A click switches a feed between Primary and Redundant.</li>
+          <li><b>Join the opportunity team</b> — When starting a project, you can add yourself to the opportunity team in Salesforce as Sales Engineer.</li>
+          <li><b>Projects page</b> — A &quot;Needs you&quot; row, a preview, close dates, sorting and pinned projects.</li>
+          <li><b>Checklist counts what&#x27;s there</b> — The checklist counts only what the project has. A cage&#x27;s feasibility request is done once VDC has completed it.</li>
+          <li><b>VDC cages without strays</b> — A rack that VDC lists for a cage but draws outside it is no longer brought into the Cage Builder. A cage from VDC with kVA and CabE known starts at the Racks step.</li>
+        </ul>
+      ]]></description>
+      <enclosure url="https://api.github.com/repos/jtisnerat/SE-Tool-Releases/releases/assets/866410422"
+                 sparkle:version="4.3.0"
+                 sparkle:shortVersionString="4.3.0"
+                 sparkle:edSignature="qzYWc8iwHKrz76aVYYN4brqouMAig62eSFcpzIY7gdy/aL8AT6qNXXG2kJsdgfote8LFXdc6m5QddIX7ngmfBw==" length="21418115"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 4.2.4</title>
       <sparkle:version>4.2.4</sparkle:version>
       <sparkle:shortVersionString>4.2.4</sparkle:shortVersionString>
