@@ -13,6 +13,32 @@
       new version" section of the SETools-Mac README for the full process.
     -->
     <item>
+      <title>Version 4.4.0</title>
+      <sparkle:version>4.4.0</sparkle:version>
+      <sparkle:shortVersionString>4.4.0</sparkle:shortVersionString>
+      <pubDate>Tue, 15 Dec 2026 10:04:09 +0000</pubDate>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:minimumUpdateVersion>4.2.0</sparkle:minimumUpdateVersion>
+      <description><![CDATA[
+        <ul>
+          <li><b>Liquid cooling</b> — Mark a project as liquid cooled, with a cold or a hot aisle, and pick the racks it cools. Type a rate per kVA, once and a month; both show beside the NRR in Colo Quote, the Cage Builder, the PDF and the mails.</li>
+          <li><b>CDUs and pipes in 3D</b> — A liquid-cooled cage gets two CDUs on one loop, so one carries the racks while the other is down. 3D shows the pipes under the floor or over the hot aisle, and &quot;LC flow&quot; shows which way the water runs.</li>
+          <li><b>The right cabinet and PDU</b> — The Cage Builder groups cabinets by rack width and points at racks that have none. Each type of circuit gets its own PDU, and the count follows the feeds.</li>
+          <li><b>One Price step</b> — Margin and monthly rate now sit in one step of the Cage Builder.</li>
+          <li><b>Search every project</b> — A button beside the search field on the Projects page looks through all projects, won, lost and archived too.</li>
+          <li><b>Clearer controls</b> — Tool icons, switches and segmented controls show what is on and move when you click. Toolbar buttons on the Projects page show their name, and &quot;Restart to Update&quot; stands out in the sidebar.</li>
+          <li><b>Sharp lines in the diagram PDF</b> — Redundant Fabric connections no longer look blurred in the exported PDF.</li>
+          <li><b>Typing beside the 3D view</b> — Letters typed into a field, such as &quot;MU4&quot; in the IBX search, no longer pick a tool.</li>
+          <li><b>Power count</b> — The Cage Builder&#x27;s Power step counts the feeds the racks really have.</li>
+        </ul>
+      ]]></description>
+      <enclosure url="https://api.github.com/repos/jtisnerat/SE-Tool-Releases/releases/assets/884472013"
+                 sparkle:version="4.4.0"
+                 sparkle:shortVersionString="4.4.0"
+                 sparkle:edSignature="y+Zhl1D0Q2lI2w31m9admrR7Ytc9sa8MTxI0h03PQXZcpxW8NEwg4oqWTWeJmArYHODo9S/r0WlgOoUTNtYeDg==" length="21949521"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 4.3.0</title>
       <sparkle:version>4.3.0</sparkle:version>
       <sparkle:shortVersionString>4.3.0</sparkle:shortVersionString>
