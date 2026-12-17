@@ -13,6 +13,31 @@
       new version" section of the SETools-Mac README for the full process.
     -->
     <item>
+      <title>Version 4.5.0</title>
+      <sparkle:version>4.5.0</sparkle:version>
+      <sparkle:shortVersionString>4.5.0</sparkle:shortVersionString>
+      <pubDate>Thu, 17 Dec 2026 09:48:38 +0000</pubDate>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:minimumUpdateVersion>4.2.0</sparkle:minimumUpdateVersion>
+      <description><![CDATA[
+        <ul>
+          <li><b>Team projects on SharePoint</b> — Every project is also saved to the Atlas SharePoint site, by team, person and Salesforce opportunity. Your team sees it on its Projects page and can copy it; hand a project over, or keep one only on this Mac.</li>
+          <li><b>SITREP</b> — A new project with an opportunity gets its SolEng-Documentation task in Salesforce, with links to its PDFs in the project&#x27;s SharePoint folder. Switch it in Settings › Projects.</li>
+          <li><b>CPL quote request to COM</b> — The mail to COM follows the CPL quote request template, with the billing account and an S&amp;P quote. Tick lines in or out beside the preview.</li>
+          <li><b>Where Internet Access is offered</b> — A new Availability tab in the EIA Reference shows Dedicated Port, Fabric Port and Network Edge at an IBX, with port speeds and the metro&#x27;s other IBX.</li>
+          <li><b>Copy and dismiss projects</b> — Duplicate a project with all configurations or only customer and site. Right-click a project in Needs you to dismiss it until something new comes up.</li>
+          <li><b>Liquid cooling in the AE mail</b> — Liquid cooling is a line of its own in the AE mail and the bundle overview, with one total beside the NRR. The NRR PDF no longer cuts it off.</li>
+          <li><b>Salesforce in Connections</b> — Settings › Connections shows Salesforce with its status, to sign in and out. The welcome page closes by itself after 10 seconds.</li>
+          <li><b>Tidier cage plan and bundle cards</b> — The plan no longer draws the pipe cut-outs (3D keeps them). A folded bundle card has no Send button; the open one has Send beside its menu.</li>
+        </ul>
+      ]]></description>
+      <enclosure url="https://api.github.com/repos/jtisnerat/SE-Tool-Releases/releases/assets/895122010"
+                 sparkle:version="4.5.0"
+                 sparkle:shortVersionString="4.5.0"
+                 sparkle:edSignature="aR+nSg22n+O5820AgjK0ilRDVpFis83RFu9s5prN6phAI+ZLyI5442/Zv8lwLyv/F23caXdZ3oiR7A7WOC1VDA==" length="23137113"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 4.4.0</title>
       <sparkle:version>4.4.0</sparkle:version>
       <sparkle:shortVersionString>4.4.0</sparkle:shortVersionString>
