@@ -13,6 +13,26 @@
       new version" section of the SETools-Mac README for the full process.
     -->
     <item>
+      <title>Version 4.6.1</title>
+      <sparkle:version>4.6.1</sparkle:version>
+      <sparkle:shortVersionString>4.6.1</sparkle:shortVersionString>
+      <pubDate>Fri, 18 Dec 2026 19:34:44 +0000</pubDate>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:minimumUpdateVersion>4.2.0</sparkle:minimumUpdateVersion>
+      <description><![CDATA[
+        <ul>
+          <li><b>PDUs for half and quarter cabinets</b> — Colo Quote offers only PDUs that lie flat for half and quarter secure cabinets; the upright ones are too tall. Where the list has none, it asks for a horizontal or special PDU as a custom PDU. Thanks to Aart van de Kuilen for the bug report.</li>
+          <li><b>SharePoint sign-in on the Projects page</b> — When saving to SharePoint waits for a sign-in, the Projects page says so, with a button to sign in. Your projects sync right after.</li>
+          <li><b>A calmer update hint</b> — The update row in the sidebar no longer pulses; its edge glows softly until you restart.</li>
+        </ul>
+      ]]></description>
+      <enclosure url="https://api.github.com/repos/jtisnerat/SE-Tool-Releases/releases/assets/902689242"
+                 sparkle:version="4.6.1"
+                 sparkle:shortVersionString="4.6.1"
+                 sparkle:edSignature="eKZZxDn/CxtY5fA6eVxq+tVc7JprKPsKeIJNtWSQnaoERyJPSzo6WgohAK2iWNEfqxOCDkQmehnEL+YHDWxMCA==" length="23419524"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 4.6.0</title>
       <sparkle:version>4.6.0</sparkle:version>
       <sparkle:shortVersionString>4.6.0</sparkle:shortVersionString>
