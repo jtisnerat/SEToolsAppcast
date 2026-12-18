@@ -13,6 +13,32 @@
       new version" section of the SETools-Mac README for the full process.
     -->
     <item>
+      <title>Version 4.6.0</title>
+      <sparkle:version>4.6.0</sparkle:version>
+      <sparkle:shortVersionString>4.6.0</sparkle:shortVersionString>
+      <pubDate>Fri, 18 Dec 2026 14:02:19 +0000</pubDate>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:minimumUpdateVersion>4.2.0</sparkle:minimumUpdateVersion>
+      <description><![CDATA[
+        <ul>
+          <li><b>NRR PDF without prices</b> — In Send, switch prices off to send the AE or the customer the scope of work only. COM&#x27;s PDF always keeps them. Thanks to Franziska Eichlseder for the feedback.</li>
+          <li><b>CDD whenever you need it</b> — A tile in Send exports the Customer Design Document as a PDF, also before the deal is won.</li>
+          <li><b>Hold ⌘ for Select &amp; move</b> — In the Cage Builder&#x27;s plan, hold ⌘ to move what the current tool works on, such as trays from the tray tool. Let go and the tool is back. Thanks to Franziska Eichlseder for the feedback.</li>
+          <li><b>Use EIA settings in the project</b> — &quot;Use in project&quot; in the EIA Reference puts the routing and the LAN block into the Diagram Builder.</li>
+          <li><b>Solution Builder 2.0</b> — Now in the sidebar under Interconnection, with its own icon; it opens in your browser after a short question. Thanks to Jorrit Kokhuis for building it.</li>
+          <li><b>Availability warnings in the Diagram Builder</b> — A line under the preview says when an IBX doesn&#x27;t offer an EIA type, a port speed or Network Edge that the diagram asks for.</li>
+          <li><b>New Settings window</b> — A sidebar like System Settings, with grouped sections, short texts and an ⓘ for details.</li>
+          <li><b>Smoother feedback</b> — Short motion when a checklist step is done, a mail is marked sent, a new project finds its VDC request and EIA availability loads.</li>
+          <li><b>Reader beside the lock</b> — The fingerprint reader always hangs beside the lock. When the lock is against a corner, the door turns round instead of the reader hanging past the wall.</li>
+        </ul>
+      ]]></description>
+      <enclosure url="https://api.github.com/repos/jtisnerat/SE-Tool-Releases/releases/assets/901366828"
+                 sparkle:version="4.6.0"
+                 sparkle:shortVersionString="4.6.0"
+                 sparkle:edSignature="FNHuLZxIKEsn1mMabB+ofgXGlyDQsBnc8e7Soo9Yf2EelOTY/6jNPM0uJzpGvr9n1DeO60cKJe8s9jR4U5L6Dg==" length="23382814"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 4.5.0</title>
       <sparkle:version>4.5.0</sparkle:version>
       <sparkle:shortVersionString>4.5.0</sparkle:shortVersionString>
