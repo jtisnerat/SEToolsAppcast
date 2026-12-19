@@ -13,6 +13,28 @@
       new version" section of the SETools-Mac README for the full process.
     -->
     <item>
+      <title>Version 4.6.2</title>
+      <sparkle:version>4.6.2</sparkle:version>
+      <sparkle:shortVersionString>4.6.2</sparkle:shortVersionString>
+      <pubDate>Sat, 19 Dec 2026 14:52:19 +0000</pubDate>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:minimumUpdateVersion>4.2.0</sparkle:minimumUpdateVersion>
+      <description><![CDATA[
+        <ul>
+          <li><b>VDC Explorer: one IBX field</b> — Type an IBX code, metro or country, or browse by region. Tick several IBXs or a whole metro and load them together; Load turns into Reload (⌘R).</li>
+          <li><b>Sizes in mm or inches</b> — The W × D × H heading sets whether sizes show in mm or inches, and which IBXs VDC keeps in inches. CabE, sorting and the Cage Builder always work in mm.</li>
+          <li><b>A tidier VDC toolbar</b> — Cages, cabinets and status filters sit in one row, with the count as a chip that clears every filter in one click. Export CSV sits beside the search, and My requests is in the VDC session menu.</li>
+          <li><b>Answers to your problem reports</b> — When an admin answers or closes a problem you reported, you get a notification and a line on the Projects page with the reply.</li>
+          <li><b>CabE for inch IBXs</b> — For IBXs that VDC keeps in inches, the cage plan now works out CabE from converted widths, also for a project opened from it in the Cage Builder.</li>
+        </ul>
+      ]]></description>
+      <enclosure url="https://api.github.com/repos/jtisnerat/SE-Tool-Releases/releases/assets/906392936"
+                 sparkle:version="4.6.2"
+                 sparkle:shortVersionString="4.6.2"
+                 sparkle:edSignature="+dW90flS8d3k0Fbe4DhyHvr4X/FiWazNaQhG3y7cU2vddBH6GsJL9L6+LZyuHpadf43TVtCPrsYcOOws9i/WDw==" length="23637670"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 4.6.1</title>
       <sparkle:version>4.6.1</sparkle:version>
       <sparkle:shortVersionString>4.6.1</sparkle:shortVersionString>
