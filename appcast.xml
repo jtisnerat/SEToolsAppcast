@@ -13,6 +13,29 @@
       new version" section of the SETools-Mac README for the full process.
     -->
     <item>
+      <title>Version 4.6.3</title>
+      <sparkle:version>4.6.3</sparkle:version>
+      <sparkle:shortVersionString>4.6.3</sparkle:shortVersionString>
+      <pubDate>Sun, 20 Dec 2026 16:50:38 +0000</pubDate>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:minimumUpdateVersion>4.2.0</sparkle:minimumUpdateVersion>
+      <description><![CDATA[
+        <ul>
+          <li><b>Projects as one list</b> — The projects page is one list: a row per project with its stage, next step, VDC, quote and close date in columns. Click Customer, Stage or Close to sort; bundles are groups you open and fold.</li>
+          <li><b>Quote status from EquiView</b> — Each project shows where its quote stands in EquiView — Draft, Approved, Customer Accepted, Order Submitted — checked along with the stage. Sign in under Settings › Connections; only the status is read, no prices.</li>
+          <li><b>⌘K like Spotlight</b> — Search floats as a glass bar, with the best hit on top and the rest grouped by kind. ⌘1 to ⌘4 narrow it to tools, projects, IBXs or people.</li>
+          <li><b>Projects in the sidebar</b> — Projects has its own place at the top of the sidebar. The tool you&#x27;re in is lit red from behind, its icon white.</li>
+          <li><b>Reload with ⌘R</b> — One reload button, with ⌘R, wherever data can be loaded again: EIA Availability, Network Edge, My VDC requests and the IBX Finder&#x27;s VDC sync.</li>
+          <li><b>One look across Atlas</b> — Buttons, sheets, chips, banners, switches, text sizes and empty and loading states now follow one style, and every tool explains itself behind the ⓘ.</li>
+        </ul>
+      ]]></description>
+      <enclosure url="https://api.github.com/repos/jtisnerat/SE-Tool-Releases/releases/assets/911613110"
+                 sparkle:version="4.6.3"
+                 sparkle:shortVersionString="4.6.3"
+                 sparkle:edSignature="t4k21DFkm4xr6AwztS01j/DYhRudqjXibDJbdDTrn0XtrnCUSMyXW0NpBRhDZjsfhjyE92dDDn51GEmayZp6Ag==" length="23660842"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 4.6.2</title>
       <sparkle:version>4.6.2</sparkle:version>
       <sparkle:shortVersionString>4.6.2</sparkle:shortVersionString>
