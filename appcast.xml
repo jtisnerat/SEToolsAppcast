@@ -13,6 +13,30 @@
       new version" section of the SETools-Mac README for the full process.
     -->
     <item>
+      <title>Version 4.6.4</title>
+      <sparkle:version>4.6.4</sparkle:version>
+      <sparkle:shortVersionString>4.6.4</sparkle:shortVersionString>
+      <pubDate>Tue, 22 Dec 2026 21:44:38 +0000</pubDate>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:minimumUpdateVersion>4.2.0</sparkle:minimumUpdateVersion>
+      <description><![CDATA[
+        <ul>
+          <li><b>Fabric prices are back</b> — Atlas has a new key for the Fabric API, so prices, service profiles and latencies load again. When Fabric can&#x27;t be reached, the Diagram Builder and Send say so and let you try again.</li>
+          <li><b>Sign-ins that hold</b> — Salesforce, VDC, EquiView, Order Automation and SharePoint sessions last longer and are renewed quietly where possible. Settings › Connections shows where each one stands, and Sign in to all does them in one go.</li>
+          <li><b>The same price everywhere</b> — Colo Quote, Cage Builder, the PDF and the mails now add up to the same total. Lines without a price say &quot;Price to follow&quot;, and the total names what it leaves out.</li>
+          <li><b>Project sync you can rely on</b> — Edits, renames and hand-overs made during a sync are kept, and vendor quotes that didn&#x27;t go up are tried again. The Projects page says when something isn&#x27;t on SharePoint yet.</li>
+          <li><b>Nothing goes missing quietly</b> — Send warns about missing vendor quotes for COM and in bundles too. Exports, copies, templates and saved files tell you when something is missing or didn&#x27;t work, and a VDC request says what it couldn&#x27;t look up first.</li>
+          <li><b>Close project in the header</b> — While a project is open, the button on the Projects page closes it. New project is in the menu next to it.</li>
+          <li><b>EIA bandwidths that can be priced</b> — Internet Access offers only the committed bandwidths the price lists have for each port speed.</li>
+        </ul>
+      ]]></description>
+      <enclosure url="https://api.github.com/repos/jtisnerat/SE-Tool-Releases/releases/assets/924102548"
+                 sparkle:version="4.6.4"
+                 sparkle:shortVersionString="4.6.4"
+                 sparkle:edSignature="UXTG96mQdYd3Qo54HIuYNFiYeEARdKDVOU1ILOf5f/AUQPuySIhc5OlkuttvhdnFuTpOO/pNravyptR5hVLZAg==" length="23891038"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 4.6.3</title>
       <sparkle:version>4.6.3</sparkle:version>
       <sparkle:shortVersionString>4.6.3</sparkle:shortVersionString>
