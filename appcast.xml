@@ -13,6 +13,31 @@
       new version" section of the SETools-Mac README for the full process.
     -->
     <item>
+      <title>Version 4.7.0</title>
+      <sparkle:version>4.7.0</sparkle:version>
+      <sparkle:shortVersionString>4.7.0</sparkle:shortVersionString>
+      <pubDate>Wed, 23 Dec 2026 20:12:44 +0000</pubDate>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:minimumUpdateVersion>4.2.0</sparkle:minimumUpdateVersion>
+      <description><![CDATA[
+        <ul>
+          <li><b>High-Security Steel Grid cage</b> — A fourth kind of cage in Colo Quote and the Cage Builder: steel grid walls, a closed steel grid roof and a skirt under the raised floor. Type its cost and attach the vendor quote; it goes through the quote, the PDF, the mails and the 3D view. Thanks to Alan O&#x27;Sullivan for the information about it.</li>
+          <li><b>Team projects open in the tools</b> — Open a colleague&#x27;s project in the Cage Builder, Colo Quote or Diagram Builder, read only and without a copy. Exported PDFs keep the owner&#x27;s name and saved prices.</li>
+          <li><b>Diagram Builder, out of Beta</b> — Click a site, service or link in the drawing to edit it, and hold ⌘ to move parts by hand. The preview fills the page, and Export is in the header on every step.</li>
+          <li><b>Clearer diagrams</b> — Lines keep clear of sites, labels and each other. Long site titles fit, and a triangle marks what an IBX doesn&#x27;t offer.</li>
+          <li><b>One total for every diagram</b> — PDF, mail and copied text use the same currency and the same sums, and say how many lines have no price. Export waits until prices are loaded, and asks when some can&#x27;t be.</li>
+          <li><b>Diagrams that stay safe</b> — A diagram from a newer Atlas or changed on another Mac is no longer overwritten. Removing a site also removes its links, and undo brings everything back in one step.</li>
+          <li><b>Cage details in the PDF</b> — A new page shows cabinet sizes, trays and aisle widths. The 1-Quote number is at the top of every quote, layout and diagram page.</li>
+          <li><b>A better-looking cage in 3D</b> — Studio light, real metal and finer edges, in the Cage Builder and in the PDF. The camera runs out softly, and large cages have far fewer parts to draw.</li>
+        </ul>
+      ]]></description>
+      <enclosure url="https://api.github.com/repos/jtisnerat/SE-Tool-Releases/releases/assets/930204814"
+                 sparkle:version="4.7.0"
+                 sparkle:shortVersionString="4.7.0"
+                 sparkle:edSignature="IvCTRCmgqHGnsGZR7hwGmOF/dfBkd+akiYKBLSPmSiTMLdv4CTgXTE/Oh9hQZ5IyPngc2QTh/oDz6HFM8w/LDA==" length="24758743"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 4.6.4</title>
       <sparkle:version>4.6.4</sparkle:version>
       <sparkle:shortVersionString>4.6.4</sparkle:shortVersionString>
